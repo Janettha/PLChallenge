@@ -19,7 +19,7 @@ class MainActivity : ComponentActivity() {
             PLChallengeTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Text(modifier = Modifier.padding(innerPadding),
-                        text = "")
+                        text = "Hola")
                 }
             }
         }
