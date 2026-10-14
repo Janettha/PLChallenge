@@ -1,4 +1,4 @@
-package com.janettha.plchallenge.ui.theme
+package com.janettha.plchallenge.core.presentation.designsystem.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -11,26 +11,42 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 
+/*val Inter = FontFamily(
+    Font(
+        resId = R.font.inter_regular,
+        weight = FontWeight.Normal
+    ),
+    Font(
+        resId = R.font.inter_semibold,
+        weight = FontWeight.SemiBold
+    ),
+    Font(
+        resId = R.font.inter_medium,
+        weight = FontWeight.Medium
+    ),
+)*/
+
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
+    primary = OrangePrimary,
     secondary = PurpleGrey80,
     tertiary = Pink80
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
+    primary = OrangePrimary,
     secondary = PurpleGrey40,
     tertiary = Pink40,
 
     /* Other default colors to override */
-    background = Color(0xFFFFFBFE),
+    background = Color(0xFFF6F2ED),
     surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
+    onPrimary = OrangePrimary,
     onSecondary = Color.White,
     onTertiary = Color.White,
     onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-
+    //onSurface = Color(0xFF1C1B1F),
+    onSurface = onSurface,
+    onSurfaceVariant = onSurfaceVariant
 )
 
 @Composable
